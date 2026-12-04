@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "invoice": {
-      "url": "https://invoice-continuity2.vercel.app/mcp"
+      "url": "https://invoice.ouroborosapps.com/mcp"
     }
   }
 }

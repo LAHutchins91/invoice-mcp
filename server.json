@@ -3,7 +3,7 @@
   "name": "io.github.LAHutchins91/invoice",
   "title": "Invoice by Ouroboros Apps",
   "description": "Freelance invoice line items, rates, due dates, and late terms for AI assistants",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://ouroborosapps.com/docs/invoice",
   "repository": {
     "url": "https://github.com/LAHutchins91/invoice-mcp",
@@ -11,14 +11,14 @@
   },
   "icons": [
     {
-      "src": "https://invoice-continuity2.vercel.app/logo.jpg",
+      "src": "https://invoice.ouroborosapps.com/logo.jpg",
       "mimeType": "image/jpeg"
     }
   ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://invoice-continuity2.vercel.app/mcp"
+      "url": "https://invoice.ouroborosapps.com/mcp"
     }
   ]
 }
