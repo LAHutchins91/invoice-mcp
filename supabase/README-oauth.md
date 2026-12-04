@@ -6,7 +6,7 @@ Continuity production requires a Supabase **Custom Access Token** hook that sets
 
 1. Run `oauth_resource_binding.sql` in the SQL editor.
 2. Supabase Dashboard → Authentication → Auth Hooks → **Customize Access Token Claims** → point at `public.invoice_access_token_hook`.
-3. Do not disable the hook while `validateMcpClaims` requires `aud` to include `https://invoice-continuity2.vercel.app/mcp`.
+3. Do not disable the hook while `validateMcpClaims` requires `aud` to include `https://invoice.ouroborosapps.com/mcp`.
 4. Visit `/connections`, disconnect OpenAI clients, then Connect again in the Apps portal.
 5. Optional: call `verify_invoice_connection` from `/mcp` the same way Continuity calls `verify_continuity_connection` (server change, separate PR).
 
